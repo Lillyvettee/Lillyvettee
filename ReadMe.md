@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey, I’m Bunny!<br><br>I’m a Full Stack AI Developer with a background in Cybersecurity and Data Science.<br><br>My work focuses on:<br>My work focuses on:<br>• Secure application development  <br>• Data analysis and machine learning  <br>• Web development and digital products  <br><br>I'm currently exploring ways to combine security, data, and modern web technologies to build meaningful tools.<br><br>Outside of coding, I'm focused on discipline, long-term growth, and building projects that push my technical and creative abilities.<br><br>Tech interests:<br>Python • JavaScript • Data Science • Cybersecurity • Web Development<br><br>Always learning, always building.
+Hey, I’m Bunny!<br><br>I’m a Full Stack AI Developer with a background in Cybersecurity and Data Science.<br><br>My work focuses on:<br>• Secure application development  <br>• Data analysis and machine learning  <br>• Web development and digital products  <br><br>I'm currently exploring ways to combine security, data, and modern web technologies to build meaningful tools.<br><br>Outside of coding, I'm focused on discipline, long-term growth, and building projects that push my technical and creative abilities.<br><br>Tech interests:<br>Python • JavaScript • Data Science • Cybersecurity • Web Development<br><br>Always learning, always building.
 
 
 # 💻 Tech Stack:
